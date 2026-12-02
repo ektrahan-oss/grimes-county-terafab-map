@@ -1429,6 +1429,17 @@
       "first_seen": "2026-11-24",
       "copy": "archive/court/2026-11-18_minutes_8667_342e9c1b.pdf",
       "text": "read from scan"
+    },
+    "8674": {
+      "title": "em 11-18",
+      "kind": "Minutes",
+      "meeting": "2026-11-18",
+      "link": "https://grimescotx.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=8674,plainText=false)",
+      "sha256": "6d4a073cec24a4d71c33741402f705664df05a26f7f790e14811aa65650d3bdc",
+      "mentions": [],
+      "first_seen": "2026-12-02",
+      "copy": "archive/court/2026-11-18_minutes_8674_6d4a073c.pdf",
+      "text": "read from scan"
     }
   }
 }
