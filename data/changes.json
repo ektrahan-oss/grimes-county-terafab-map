@@ -351,5 +351,11 @@
     "date": "2026-12-02",
     "layer": "wells",
     "summary": "Water wells: 12 wells added, 1 well changed"
+  },
+  {
+    "date": "2026-12-04",
+    "layer": "gauges",
+    "summary": "Stream gauges: Navasota River at Old San Antonio Road near Bryan is now below normal for the time of year (was much below normal)",
+    "link": "https://waterdata.usgs.gov/monitoring-location/USGS-08110800/"
   }
 ]
