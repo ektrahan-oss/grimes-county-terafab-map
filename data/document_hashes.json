@@ -1450,6 +1450,17 @@
       "mentions": [],
       "first_seen": "2026-12-04",
       "copy": "archive/court/2026-12-02_minutes_8675_c108b398.pdf"
+    },
+    "8679": {
+      "title": "Commissioners Court Regular Agenda 12/16/2026",
+      "kind": "Agenda",
+      "meeting": "2026-12-16",
+      "link": "https://grimescotx.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=8679,plainText=false)",
+      "sha256": "f6e951a553e867de159ab40858b498bd2bdae36029db18649402cdfd6403e70a",
+      "mentions": [],
+      "first_seen": "2026-12-11",
+      "copy": "archive/court/2026-12-16_agenda_8679_f6e951a5.pdf",
+      "text": "read from scan"
     }
   }
 }
