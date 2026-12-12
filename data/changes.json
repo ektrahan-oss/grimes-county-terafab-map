@@ -369,5 +369,11 @@
     "layer": "gauges",
     "summary": "Stream gauges: Navasota River at Old San Antonio Road near Bryan is now below normal for the time of year (was much below normal)",
     "link": "https://waterdata.usgs.gov/monitoring-location/USGS-08110800/"
+  },
+  {
+    "date": "2026-12-12",
+    "layer": "permits",
+    "summary": "Permits: new, Commissioners Court agenda item for 2026-12-16: Veterans Services, Emergency Management Services Presentation of Monthly Commissioners Court Liaison Reports: 8. County Judge: Maintenance, HR, IT, Emergency Management, Road Department, Veterans Services, Elections, Navasota Grimes County Chamber of Commerce;. Status: on the agenda",
+    "link": "https://grimescotx.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=8679,plainText=false)"
   }
 ]

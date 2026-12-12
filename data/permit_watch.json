@@ -1,12 +1,12 @@
 {
   "_checked": {
     "air": "2026-11-30",
-    "corps": "2026-12-11",
-    "county": "2026-12-11",
-    "rrc": "2026-12-11",
+    "corps": "2026-12-12",
+    "county": "2026-12-12",
+    "rrc": "2026-12-12",
     "tceq": "2026-11-30",
-    "tdlr": "2026-12-11",
-    "txdot": "2026-12-11"
+    "tdlr": "2026-12-12",
+    "txdot": "2026-12-12"
   },
   "_recorded": [
     "air",
@@ -34,6 +34,12 @@
     "status": "on the agenda",
     "link": "https://grimescotx.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=6648,plainText=false)",
     "first_seen": "2026-10-29"
+  },
+  "county:49e5bd5634ca": {
+    "what": "Commissioners Court agenda item for 2026-12-16: Veterans Services, Emergency Management Services Presentation of Monthly Commissioners Court Liaison Reports: 8. County Judge: Maintenance, HR, IT, Emergency Management, Road Department, Veterans Services, Elections, Navasota Grimes County Chamber of Commerce;",
+    "status": "on the agenda",
+    "link": "https://grimescotx.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=8679,plainText=false)",
+    "first_seen": "2026-12-12"
   },
   "county:53696e2aab96": {
     "what": "Commissioners Court agenda item for 2026-11-18: Discuss and take action on the Grimes County Fire Marshal office implementing an Open Burn Permit. Grimes County IT Director - Gregg Cannon (JF)",

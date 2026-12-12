@@ -1456,11 +1456,17 @@
       "kind": "Agenda",
       "meeting": "2026-12-16",
       "link": "https://grimescotx.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=8679,plainText=false)",
-      "sha256": "f6e951a553e867de159ab40858b498bd2bdae36029db18649402cdfd6403e70a",
+      "sha256": "9a25a9c53c8f177a3f6d76384298274f1fb375f15fad2cb1bd7e31d4587d3914",
       "mentions": [],
       "first_seen": "2026-12-11",
-      "copy": "archive/court/2026-12-16_agenda_8679_f6e951a5.pdf",
-      "text": "read from scan"
+      "copy": "archive/court/2026-12-16_agenda_8679_9a25a9c5.pdf",
+      "earlier": [
+        {
+          "sha256": "f6e951a553e867de159ab40858b498bd2bdae36029db18649402cdfd6403e70a",
+          "copy": "archive/court/2026-12-16_agenda_8679_f6e951a5.pdf",
+          "replaced": "2026-12-12"
+        }
+      ]
     }
   }
 }
