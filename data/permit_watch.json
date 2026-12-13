@@ -63,7 +63,8 @@
     "what": "Railroad Commission pipeline permit T-4 00401 in Grimes County, BP PIPELINES (NORTH AMERICA),INC (crude oil)",
     "status": "in service",
     "link": "https://www.rrc.texas.gov/resource-center/research/gis-viewer/",
-    "first_seen": "2026-10-01"
+    "first_seen": "2026-10-01",
+    "missing_since": "2026-12-12"
   },
   "rrc:00503:COPANO PIPELINES/UP GLFCOAST LLC": {
     "what": "Railroad Commission pipeline permit T-4 00503 in Grimes County, COPANO PIPELINES/UP GLFCOAST LLC (natural gas)",
