@@ -2,7 +2,7 @@
 
 The agreement is Exhibit B (pages 39 to 48) of the county's fully executed tax abatement agreement.
 Its last page lists the Designated Roads: CR 177, CR 176, CR 171, CR 164, CR 166 and CR 266. It does
-not limit them to named segments, so each road is drawn whole. CR 266 is not drawn: neither the state's
+not limit them to named segments. Only the parts within a mile of the reinvestment zone are drawn. CR 266 is not drawn: neither the state's
 road file nor the Census Bureau's has a Grimes County road with that number (checked December 14, 2026).
 SpaceX may change the list without the
 county's consent to remove roads, and no updated list has been posted.
@@ -14,7 +14,7 @@ Run by hand when the county posts a changed list:
 """
 import geopandas as gpd
 
-from common import DATA, fetch_json, publish_geojson
+from common import DATA, WORK_CRS, fetch_json, publish_geojson
 
 AGREEMENT = ("https://grimescountytexas.gov/vertical/sites/%7B958238D0-27E6-4F6C-919E-F1D98542C5FD%7D/uploads/"
              "Tax_Abatement_Agreement_-_SpaceX_-_Grimes_County_(FULLY_EXECUTED).pdf")
@@ -22,10 +22,11 @@ ROADWAYS = "https://services.arcgis.com/KTcxiTD9dsQw4r7Z/arcgis/rest/services/Tx
 DESIGNATED = ["164", "166", "171", "176", "177", "266"]      # as listed in the agreement
 OUT = DATA / "construction_routes.geojson"
 NOT_IN_ROAD_FILE = ["266"]                                   # listed, but in no public road file
+NEAR_MILES = 1                                               # draw only the parts this close to the reinvestment zone
 AS_OF = "December 14, 2026"
 POPUP = ("Designated construction route under the Road Use Agreement between Grimes County and SpaceX (June 3, 2026). "
          "Heavy construction trucks are limited to these county roads; $1,000 fine per truck on other county roads. "
-         "SpaceX must repair damage and keep a $1 million escrow. SpaceX may change this list, and any updated list has not been posted.")
+         "SpaceX must repair damage and keep a $1 million escrow. SpaceX may update this list, and any updated list has not been posted.")
 
 
 def main():
@@ -39,13 +40,17 @@ def main():
                          "Update NOT_IN_ROAD_FILE. Nothing written.")
     note = (f"The agreement lists {len(DESIGNATED)} county roads. {len(roads['RTE_NBR'].unique())} are drawn. "
             + " ".join(f"County Road {n} is on the list but is not drawn, because public road files show no Grimes County road with that number." for n in missing)
-            + f" List as signed June 3, 2026; checked {AS_OF}.")
-    roads = roads.dissolve("RTE_NBR", as_index=False).sort_values("RTE_NBR")
-    miles = roads.to_crs(2277).length / 5280
+            + f" Only the parts within {NEAR_MILES} mile of the reinvestment zone are drawn. List as signed June 3, 2026; checked {AS_OF}.")
+    roads = roads.dissolve("RTE_NBR", as_index=False).sort_values("RTE_NBR").to_crs(WORK_CRS)
+    whole = roads.length / 5280
+    zone = gpd.read_file(DATA / "reinvestment_zone.geojson").to_crs(WORK_CRS).geometry.union_all()
+    roads["geometry"] = roads.intersection(zone.buffer(NEAR_MILES * 5280))
+    miles = roads.length / 5280
     roads["name"] = "County Road " + roads["RTE_NBR"]
     roads["description"] = POPUP
-    roads["Length"] = [f"About {m:.1f} miles" for m in miles]
-    roads["Drawn"] = "The whole county road. The agreement names the road and does not limit it to a segment."
+    roads["Length"] = [f"About {m:.1f} miles drawn" + ("" if w - m < 0.1 else f", of about {w:.1f} miles in all") for m, w in zip(miles, whole)]
+    roads["Drawn"] = [("The whole road." if w - m < 0.1 else "Only the part within a mile of the reinvestment zone.")
+                      + " The agreement names the road and does not say which part." for m, w in zip(miles, whole)]
     roads["Source"] = "Road Use Agreement, Exhibit B of the tax abatement agreement (pages 39 to 48); road lines from TxDOT"
     roads["As of"] = AS_OF
     roads["url"] = AGREEMENT
