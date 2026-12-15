@@ -396,5 +396,17 @@
     "date": "2026-12-14",
     "layer": "haul",
     "summary": "Construction routes: new, with 5 roads"
+  },
+  {
+    "date": "2026-12-15",
+    "layer": "gauges",
+    "summary": "Stream gauges: Navasota River at Old San Antonio Road near Bryan is now below normal for the time of year (was much below normal)",
+    "link": "https://waterdata.usgs.gov/monitoring-location/USGS-08110800/"
+  },
+  {
+    "date": "2026-12-15",
+    "layer": "permits",
+    "summary": "Permits: no longer listed, Railroad Commission pipeline permit T-4 00401 in Grimes County, BP PIPELINES (NORTH AMERICA),INC (crude oil)",
+    "link": "https://www.rrc.texas.gov/resource-center/research/gis-viewer/"
   }
 ]

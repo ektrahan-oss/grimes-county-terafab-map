@@ -1,12 +1,12 @@
 {
   "_checked": {
     "air": "2026-11-30",
-    "corps": "2026-12-13",
-    "county": "2026-12-13",
-    "rrc": "2026-12-12",
+    "corps": "2026-12-15",
+    "county": "2026-12-15",
+    "rrc": "2026-12-15",
     "tceq": "2026-11-30",
-    "tdlr": "2026-12-12",
-    "txdot": "2026-12-13"
+    "tdlr": "2026-12-15",
+    "txdot": "2026-12-15"
   },
   "_recorded": [
     "air",
@@ -58,13 +58,6 @@
     "status": "in service",
     "link": "https://www.rrc.texas.gov/resource-center/research/gis-viewer/",
     "first_seen": "2026-10-01"
-  },
-  "rrc:00401:BP PIPELINES (NORTH AMERICA),INC": {
-    "what": "Railroad Commission pipeline permit T-4 00401 in Grimes County, BP PIPELINES (NORTH AMERICA),INC (crude oil)",
-    "status": "in service",
-    "link": "https://www.rrc.texas.gov/resource-center/research/gis-viewer/",
-    "first_seen": "2026-10-01",
-    "missing_since": "2026-12-12"
   },
   "rrc:00503:COPANO PIPELINES/UP GLFCOAST LLC": {
     "what": "Railroad Commission pipeline permit T-4 00503 in Grimes County, COPANO PIPELINES/UP GLFCOAST LLC (natural gas)",
