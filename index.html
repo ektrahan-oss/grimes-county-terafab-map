@@ -311,6 +311,7 @@
         { label: "Pending application", color: "#E66101", radius: 8, test: p => /^pending/i.test(p.Status || "") },
         { label: "Land purchase, not a permit", color: "#A63D2F", radius: 7, test: p => /purchase/i.test(p.Status || "") },
         { label: "Energy project in the grid queue", color: "#6A3D9A", radius: 7, test: p => /queue/i.test(p.Status || "") },
+        { label: "Proposed grid station, under review", color: "#1F78B4", radius: 7, test: p => /^proposed/i.test(p.Status || "") },
         { label: "Other filing", color: "#8C8C8C", radius: 6, test: () => true }
       ] },
     { id: "parcels", name: "Parcel lines", desc: "Property boundaries", tiles: "data/parcels", kind: "outline", color: "#7A6A55", minZoom: 13,

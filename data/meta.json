@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-13",
+  "updated": "2026-12-14",
   "layers": {
     "county": {
       "updated": "2026-12-02",
@@ -132,9 +132,9 @@
       "feature_count": 132
     },
     "filings": {
-      "updated": "2026-12-13",
+      "updated": "2026-12-14",
       "source": "TCEQ Central Registry, TCEQ air permit search, ERCOT GIS Report and Grimes Central Appraisal District records",
-      "feature_count": 7
+      "feature_count": 8
     }
   }
 }
