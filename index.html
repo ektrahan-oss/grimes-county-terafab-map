@@ -297,6 +297,7 @@
   const LAYERS = [
     { id: "county", one: "county line", name: "County boundary", desc: "Grimes County, U.S. Census Bureau", url: "data/grimes_county.geojson", kind: "outline", color: "#5F6E68", on: true },
     { id: "zone", one: "reinvestment zone", name: "Reinvestment zone", desc: "About 22,000 acres approved June 2026", url: "data/reinvestment_zone.geojson", kind: "fill", color: "#C8962E", on: true, under: true },
+    { id: "tsmc", one: "proposed TSMC zone", name: "Proposed TSMC zone", desc: "About 3,232 acres in Brazos County, proposed and not final", url: "data/tsmc_zone.geojson", kind: "fill", color: "#6A4C93", on: true, under: true },
     { id: "holdings", one: "project-linked holding", name: "Project-linked holdings", desc: "Land a company tied to the project owns, or holds an option to buy", url: "data/project_holdings.geojson", kind: "fill", color: "#A63D2F", weight: 1.5, fillOpacity: 0.3, counts: false, on: true,
       note: "Owned: land listed under WIT TECH LLC in Grimes Central Appraisal District records. Tract lines inside each block are merged. Includes about 2,480 acres once set aside for the Smith Lake Solar project. Recent deeds recorded with the County Clerk are shown too, before the appraisal records catch up; their pop-ups say so. Under option: land a project company has a recorded right to buy but has not bought. It still belongs to its owner. A point marks an option whose exact boundaries are not yet located. The About tab shows when the records were last checked.",
       classes: [
@@ -716,7 +717,7 @@
 
   // Layers are listed by topic. A topic's own switch turns all of its layers on or off together.
   const TOPICS = [
-    { name: "Site and boundaries", open: true, ids: ["zone", "holdings", "filings", "county", "parcels", "places", "schools"] },
+    { name: "Site and boundaries", open: true, ids: ["zone", "holdings", "filings", "tsmc", "county", "parcels", "places", "schools"] },
     { name: "People, housing and land", ids: ["census", "land", "growth"] },
     { name: "Transport", ids: ["drive", "routes", "traffic"] },
     { name: "Energy", ids: ["pipelines", "power"] },
@@ -1150,6 +1151,7 @@
   // id matches the layer's entry in data/meta.json, which holds its last updated date
   const SOURCES = [
     { id: "zone",      name: "Reinvestment zone",  why: "The land the county designated for the project's tax agreement.", source: "Grimes County Commissioners Court order; parcel shapes from TxGIO", url: "https://grimescountytexas.gov/index.asp?DE=41B01CCB-E7BC-4B13-AA5B-6E776B28053E&SEC=29DD23F1-21FF-472B-9DB3-CC5315345627" },
+    { id: "tsmc",      name: "Proposed TSMC zone", why: "A second chip campus is proposed about 17 miles west of the Terafab site, in Brazos County. Both would draw on the same roads, workers and housing.", source: "Texas Comptroller, JETI application J0055; parcel shapes from TxGIO", url: "https://comptroller.texas.gov/economy/development/prop-tax/jeti/application-details.php?id=J0055" },
     { id: "holdings",  name: "Project-linked holdings", why: "The zone is land the county designated; this is land a project-linked company is actually listed on, which shows where buying has gone beyond or stopped short of the zone. Land under a recorded option is shown apart, because it has not been sold.", source: "Grimes Central Appraisal District parcel records, merged into blocks; recent deeds not yet in appraisal records, and options, from Grimes County Clerk records", url: "https://gis.bisclient.com/grimescad/" },
     { id: "filings",   name: "Permits & filings",  why: "Where the paperwork stands: the permits and filings that exist for the project or for construction beside it, and a dated list of those that have not been found yet.", source: "TCEQ Central Registry and air permit search, U.S. Army Corps of Engineers permit data, ERCOT GIS Report, Grimes Central Appraisal District", url: "https://www15.tceq.texas.gov/crpub/" },
     { id: "parcels",   name: "Parcel lines",       why: "So a landowner can find their own tract and see how it sits against the zone and the other layers. Owners are not named; the appraisal district's own map is the place to look one up.", source: "TxGIO StratMap Land Parcels, from the Grimes Central Appraisal District. The layer's legend gives the date of the parcel map.", url: "https://gis.bisclient.com/grimescad/" },

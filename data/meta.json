@@ -135,6 +135,11 @@
       "updated": "2026-12-14",
       "source": "TCEQ Central Registry, TCEQ air permit search, ERCOT GIS Report and Grimes Central Appraisal District records",
       "feature_count": 6
+    },
+    "tsmc": {
+      "updated": "2026-12-14",
+      "source": "https://comptroller.texas.gov/economy/development/prop-tax/jeti/application-details.php?id=J0055",
+      "feature_count": 1
     }
   }
 }

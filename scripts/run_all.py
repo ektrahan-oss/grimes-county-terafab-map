@@ -10,8 +10,9 @@ Yearly sources ride along in the monthly run. Population and housing checks for 
 release and does nothing if there is none; school enrollment picks up a new school year when
 the state adds it.
 
-Three layers are only run by hand, with --only: holdings (when checking for new purchases),
-land (when a new parcel release is out) and drive (a one-time layer). Parcel lines have their
+Four layers are only run by hand, with --only: holdings (when checking for new purchases),
+land (when a new parcel release is out), drive (a one-time layer) and tsmc (when the
+application's status changes). Parcel lines have their
 own script, build_parcel_tiles.py, also run by hand. So does Growth since 1985: growth_counties.py
 then build_growth.py, once a year when USGS adds a year of land cover.
 
@@ -80,6 +81,7 @@ LAYERS = {
     "holdings":  (module_main("fetch_project_holdings"), False, False),  # checked by hand: --only holdings
     "land":      (module_main("build_land_values"), False, False),       # by hand when a new parcel release is out: --only land
     "drive":     (module_main("build_drive_times"), False, False),      # one-time layer: --only drive
+    "tsmc":      (module_main("build_tsmc_zone"), False, False),        # by hand when the application's status changes: --only tsmc
     "gauges":    (module_main("build_stream_gauges"), True, True),         # river flow and reservoir level move daily
     "news":      (module_main("build_news"), True, True),
     "documents": (module_main("watch_documents"), True, True),
