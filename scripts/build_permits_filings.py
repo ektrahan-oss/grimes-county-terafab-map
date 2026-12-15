@@ -33,6 +33,8 @@ APPRAISAL = "https://gis.bisclient.com/grimescad/"
 
 # Status decides the symbol on the map, so use one of these four wordings
 ACTIVE, PENDING, PURCHASE, QUEUE = "Active permit", "Pending application", "Land purchase, not a permit", "Energy project in the grid queue"
+PROPOSED = "Proposed grid station, under review"
+TMPA = "https://www.texasmpa.org/gibbons-creek/"
 
 # (longitude, latitude), then the pop-up's lines in the order they are shown
 ITEMS = [
@@ -110,6 +112,17 @@ ITEMS = [
         "As of": "October 8, 2026",
         "url": ERCOT, "link": "ERCOT's monthly reports",
         "id": "ercot-27INR0115"}),
+    ((-96.082, 30.623), {
+        "name": "Proposed 765-kV station at Gibbons Creek",
+        "description": "Proposed 765-kV station (TMPA). Under ERCOT review, not approved. Estimated in service June 2032.",
+        "Status": PROPOSED,
+        "Proposed by": "Texas Municipal Power Agency (TMPA)",
+        "What it would do": "Tie the existing 345 kV and 138 kV lines here to a planned 765-kV grid. It would move power, not generate it.",
+        "Location": "The existing Gibbons Creek substation, where the 345 kV and 138 kV lines on this map meet. The agency says the new station would be at this site. No line routes are shown.",
+        "Source": "Texas Municipal Power Agency project page and fact sheet, November 2026",
+        "As of": "December 14, 2026",
+        "url": TMPA, "link": "See the agency's project page",
+        "id": "tmpa-gibbons-765"}),
 ]
 
 # Filings looked for and not found: (wording, date last checked by hand, how the watch would spot one).
