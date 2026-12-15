@@ -334,6 +334,7 @@
         { label: "30 minutes to 1 hour", color: "#4A90C8", test: p => p.minutes <= 60 },
         { label: "1 to 1.5 hours", color: "#0A4A8F", test: () => true }
       ] },
+    { id: "haul", one: "construction route", name: "Construction routes (Road Use Agreement)", desc: "County roads heavy construction trucks must use", url: "data/construction_routes.geojson", kind: "line", color: "#E6550D", weight: 4, on: true },
     { id: "routes", one: "likely route", name: "Likely routes", desc: "Probable routes to nearby cities, approximate", url: "data/drive_routes.geojson", kind: "line", color: "#0B3D66", weight: 3 },
     { id: "traffic", one: "traffic count station", name: "Traffic counts", desc: "TxDOT average vehicles per day", url: "data/traffic_counts.geojson", kind: "point", color: "#B23A48",
       popupExtra: p => {
@@ -718,7 +719,7 @@
   const TOPICS = [
     { name: "Site and boundaries", open: true, ids: ["zone", "holdings", "filings", "county", "parcels", "places", "schools"] },
     { name: "People, housing and land", ids: ["census", "land", "growth"] },
-    { name: "Transport", ids: ["drive", "routes", "traffic"] },
+    { name: "Transport", ids: ["haul", "drive", "routes", "traffic"] },
     { name: "Energy", ids: ["pipelines", "power"] },
     { name: "Water", ids: ["flood", "streams", "gauges", "watersheds", "outfalls", "water_rights", "wells", "aquifers"] }
   ];
@@ -1160,6 +1161,7 @@
     { id: "growth",    name: "Growth since 1985",  why: "How fast homes, businesses and roads have spread across the area over 40 years, so growth after the plant can be measured against the long-run pace. Developed means all four of the survey's developed classes, from roads and large yards to downtowns.", source: "U.S. Geological Survey Annual National Land Cover Database, Collection 1.2 (1985 to 2025, 30 m). Built by hand when a new year is released.", url: "https://www.usgs.gov/centers/eros/science/annual-national-land-cover-database" },
     { id: "land",      name: "Land value per acre", why: "What the appraisal district values land at across the county, and how that has moved since tax year 2025, the last full year before the project was announced. Shown only as the middle value of at least 5 parcels in an area, never for one property.", source: "TxGIO StratMap Land Parcels, from the Grimes Central Appraisal District. Rebuilt by hand when a new release is out.", url: "https://data.geographic.texas.gov/" },
     { id: "drive",     name: "Drive times",        why: "Shows where workers could plausibly commute from, and so where housing and traffic pressure may land.", source: "OpenStreetMap roads, routed with Valhalla. Built once, not refreshed.", url: "https://valhalla1.openstreetmap.de/" },
+    { id: "haul",      name: "Construction routes (Road Use Agreement)", why: "The county roads the project's heavy construction trucks are limited to, under an agreement that also makes SpaceX repair damage. Neighbors can see which roads will carry the trucks.", source: "Grimes County tax abatement agreement, Exhibit B; road lines from TxDOT", url: "https://grimescountytexas.gov/vertical/sites/%7B958238D0-27E6-4F6C-919E-F1D98542C5FD%7D/uploads/Tax_Abatement_Agreement_-_SpaceX_-_Grimes_County_(FULLY_EXECUTED).pdf" },
     { id: "routes",    name: "Likely routes",      why: "The roads most likely to carry commuters and deliveries to the site.", source: "OpenStreetMap roads, routed with Valhalla. Built once, not refreshed.", url: "https://valhalla1.openstreetmap.de/" },
     { id: "traffic",   name: "Traffic counts",     why: "A baseline of how busy each road was before the plant opens. Each station's 2023 to 2025 average is kept as a yardstick, so later counts show where traffic has grown since construction began.", source: "Texas Department of Transportation", url: "https://www.txdot.gov/data-maps.html" },
     { id: "pipelines", name: "Pipelines",          why: "The plant plans its own gas-fired power, so gas supply lines matter. Other pipelines show what already crosses the area.", source: "Railroad Commission of Texas", url: "https://www.rrc.texas.gov/resource-center/research/gis-viewer/" },

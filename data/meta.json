@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-13",
+  "updated": "2026-12-14",
   "layers": {
     "county": {
       "updated": "2026-12-02",
@@ -135,6 +135,11 @@
       "updated": "2026-12-13",
       "source": "TCEQ Central Registry, TCEQ air permit search, ERCOT GIS Report and Grimes Central Appraisal District records",
       "feature_count": 7
+    },
+    "haul": {
+      "updated": "2026-12-14",
+      "source": "https://grimescountytexas.gov/vertical/sites/%7B958238D0-27E6-4F6C-919E-F1D98542C5FD%7D/uploads/Tax_Abatement_Agreement_-_SpaceX_-_Grimes_County_(FULLY_EXECUTED).pdf",
+      "feature_count": 5
     }
   }
 }

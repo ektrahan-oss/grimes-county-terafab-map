@@ -179,13 +179,13 @@ def publish_features(layer_id, label, path, features, source, noun=("feature", "
     return path.stat().st_size
 
 
-def publish_geojson(layer_id, label, path, gdf, source, noun=("feature", "features"), key=None):
+def publish_geojson(layer_id, label, path, gdf, source, noun=("feature", "features"), key=None, note=None):
     """publish_features for a GeoDataFrame: reprojects to EPSG:4326, rounds coordinates, drops empty properties."""
     features = json.loads(gdf.to_crs(4326).to_json(drop_id=True))["features"]
     for f in features:
         f["geometry"]["coordinates"] = _rounded(f["geometry"]["coordinates"])
         f["properties"] = {k: v for k, v in f["properties"].items() if v is not None}
-    return publish_features(layer_id, label, path, features, source, noun, key)
+    return publish_features(layer_id, label, path, features, source, noun, key, note=note)
 
 
 def read_parcel_file(zip_path, columns, ignore_geometry=False):

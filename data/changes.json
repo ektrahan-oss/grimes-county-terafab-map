@@ -381,5 +381,10 @@
     "layer": "gauges",
     "summary": "Stream gauges: Navasota River at Old San Antonio Road near Bryan is now much below normal for the time of year (was below normal)",
     "link": "https://waterdata.usgs.gov/monitoring-location/USGS-08110800/"
+  },
+  {
+    "date": "2026-12-14",
+    "layer": "haul",
+    "summary": "Construction routes: new, with 5 roads"
   }
 ]

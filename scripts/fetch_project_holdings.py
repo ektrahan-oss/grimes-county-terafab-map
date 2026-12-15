@@ -247,11 +247,19 @@ def layer_note(parcels, zone, not_drawn):
     if not_drawn:
         totals += (f" {len(not_drawn)} of the accounts, about {sum(a['acres'] for a in not_drawn):,.0f} acres, are not drawn: "
                    "the district's map has no shape for them yet.")
+    return totals
+
+
+def outside_note(parcels, zone, deed_shapes):
+    """How much of the mapped land lies outside the zone, counting the recorded deeds drawn on the map."""
     if zone is None:
-        return totals
+        return ""
     land = parcels.geometry.union_all()
+    for shape in deed_shapes:
+        land = land.union(shape)
     mapped, outside = land.area / 43560, land.difference(zone).area / 43560
-    return (f"{totals} About {round(outside, -1):,.0f} of the roughly {round(mapped, -1):,.0f} mapped acres "
+    counting = "Counting those deeds, about" if deed_shapes else "About"
+    return (f" {counting} {round(outside, -1):,.0f} of the roughly {round(mapped, -1):,.0f} mapped acres "
             f"({outside / mapped:.0%}) lie outside the reinvestment zone.")
 
 
@@ -365,6 +373,8 @@ def main():
         else:
             note += (f" {len(NOT_PLACED)} more deeds recorded from {NOT_PLACED[0]['recorded']} to {NOT_PLACED[-1]['recorded']} are not drawn yet: "
                      "the acreage or the tract is not confirmed.")
+    deed_shapes = [gpd.read_file(d["outline"]).to_crs(WORK_CRS).geometry.union_all() for d in RECORDED] if recorded else []
+    note += outside_note(parcels, zone, [s for s in deed_shapes if s.geom_type != "Point"])
     note += f" County Clerk records searched {CLERK_CHECKED}."
     head = '{\n  "type": "FeatureCollection",\n' + (f'  "note": {json.dumps(note)},\n' if note else "")
     OUT.write_text(head + '  "features": [\n' + lines + "\n  ]\n}\n", encoding="utf-8")

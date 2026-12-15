@@ -211,5 +211,32 @@
     "url": "https://grimes.tx.publicsearch.us/",
     "lat": 30.5894,
     "lng": -96.0265
+  },
+  {
+    "date": "2026-12-10",
+    "title": "College Station ISD approves TSMC zone and tax agreement",
+    "summary": "The College Station ISD board voted 6-0, with one abstention, to enter a state JETI tax agreement with TSMC and to designate the roughly 3,232-acre TSMC Reinvestment Zone No. 1 south of College Station, about 17 miles west of the Terafab site. The agreement still needs the governor's approval, and TSMC has not made a final investment decision.",
+    "source": "College Station ISD",
+    "url": "https://www.csisd.org/our-district/board/tsmc-jeti-application",
+    "lat": 30.5225,
+    "lng": -96.329
+  },
+  {
+    "date": "2026-12-15",
+    "title": "Brazos County commissioners set closed-session talks on TSMC",
+    "summary": "The Brazos County Commissioners Court agenda for December 15, 2026 lists a closed session on economic development negotiations for the TSMC manufacturing facility, which the county calls Project Ad Astra. No incentive agreement or public hearing is scheduled for a vote. The agenda lets the court consider action after the closed session.",
+    "source": "Brazos County Commissioners Court agenda",
+    "url": "https://brazos.primegov.com/Portal/Meeting?meetingTemplateId=1510",
+    "lat": 30.5225,
+    "lng": -96.329
+  },
+  {
+    "date": "2026-12-24",
+    "title": "Governor's deadline on TSMC's tax agreement",
+    "summary": "The governor has 30 days from the Comptroller's recommendation to decide whether to enter a JETI agreement with TSMC. The Comptroller posted its recommendation on November 24, 2026, which puts the deadline at about December 24, 2026. Both the governor and the school district must agree for the tax limit to go ahead.",
+    "source": "Texas Comptroller, JETI process and timeline",
+    "url": "https://comptroller.texas.gov/economy/development/prop-tax/jeti/process.php",
+    "lat": 30.5225,
+    "lng": -96.329
   }
 ]
