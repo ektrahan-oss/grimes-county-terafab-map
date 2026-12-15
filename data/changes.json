@@ -391,5 +391,10 @@
     "date": "2026-12-14",
     "layer": "tsmc",
     "summary": "Proposed TSMC zone: new, with 1 outline"
+  },
+  {
+    "date": "2026-12-14",
+    "layer": "haul",
+    "summary": "Construction routes: new, with 5 roads"
   }
 ]

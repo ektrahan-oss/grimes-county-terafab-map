@@ -82,6 +82,7 @@ LAYERS = {
     "land":      (module_main("build_land_values"), False, False),       # by hand when a new parcel release is out: --only land
     "drive":     (module_main("build_drive_times"), False, False),      # one-time layer: --only drive
     "tsmc":      (module_main("build_tsmc_zone"), False, False),        # by hand when the application's status changes: --only tsmc
+    "haul":      (module_main("build_construction_routes"), False, False),   # by hand when the county posts a changed road list: --only haul
     "gauges":    (module_main("build_stream_gauges"), True, True),         # river flow and reservoir level move daily
     "news":      (module_main("build_news"), True, True),
     "documents": (module_main("watch_documents"), True, True),

@@ -140,6 +140,11 @@
       "updated": "2026-12-14",
       "source": "https://comptroller.texas.gov/economy/development/prop-tax/jeti/application-details.php?id=J0055",
       "feature_count": 1
+    },
+    "haul": {
+      "updated": "2026-12-14",
+      "source": "https://grimescountytexas.gov/vertical/sites/%7B958238D0-27E6-4F6C-919E-F1D98542C5FD%7D/uploads/Tax_Abatement_Agreement_-_SpaceX_-_Grimes_County_(FULLY_EXECUTED).pdf",
+      "feature_count": 5
     }
   }
 }
