@@ -1467,6 +1467,17 @@
           "replaced": "2026-12-12"
         }
       ]
+    },
+    "8685": {
+      "title": "01012027 SPECIAL AGENDA - Swearing In Ceremony - Elected Officials - 9 A.M.",
+      "kind": "Agenda",
+      "meeting": "2027-01-01",
+      "link": "https://grimescotx.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=8685,plainText=false)",
+      "sha256": "ac2fb88472c0cb0ff2c0b8410862947954a54925b4d9b300fa9e6cfc1cb86f17",
+      "mentions": [],
+      "first_seen": "2026-12-16",
+      "copy": "archive/court/2027-01-01_agenda_8685_ac2fb884.pdf",
+      "text": "read from scan"
     }
   }
 }
