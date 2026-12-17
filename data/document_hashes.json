@@ -1478,6 +1478,16 @@
       "first_seen": "2026-12-16",
       "copy": "archive/court/2027-01-01_agenda_8685_ac2fb884.pdf",
       "text": "read from scan"
+    },
+    "8686": {
+      "title": "minutes 12-16",
+      "kind": "Minutes",
+      "meeting": "2026-12-16",
+      "link": "https://grimescotx.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=8686,plainText=false)",
+      "sha256": "4decaff740880ac30cef5b15b860c9e3c619c2f8a4c9d93b591b4ecfd5d90936",
+      "mentions": [],
+      "first_seen": "2026-12-17",
+      "copy": "archive/court/2026-12-16_minutes_8686_4decaff7.pdf"
     }
   }
 }
