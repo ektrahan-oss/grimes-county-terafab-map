@@ -408,5 +408,11 @@
     "layer": "permits",
     "summary": "Permits: no longer listed, Railroad Commission pipeline permit T-4 00401 in Grimes County, BP PIPELINES (NORTH AMERICA),INC (crude oil)",
     "link": "https://www.rrc.texas.gov/resource-center/research/gis-viewer/"
+  },
+  {
+    "date": "2026-12-24",
+    "layer": "entities",
+    "summary": "Entity watch: new company on the state's franchise tax list, X SUBSCRIPTION CORP. (same mailing address as SpaceX (1 Rocket Rd); texas corporation, Hawthorne, CA, dated 2026-09-29). Link to the project: not confirmed.",
+    "link": "https://comptroller.texas.gov/taxes/franchise/account-status/search/32108341952"
   }
 ]
