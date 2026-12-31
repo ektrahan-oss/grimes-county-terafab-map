@@ -1500,22 +1500,34 @@
       "kind": "Agenda",
       "meeting": "2027-01-06",
       "link": "https://grimescotx.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=8690,plainText=false)",
-      "sha256": "0041a6ca67864c5529bac909959e2555c180eac560ff82b29436908fcbde222e",
+      "sha256": "47376d4654e7d4ed43ce3fb6d35d8ef1d8cc0343a3da2d1400e7d513e021752d",
       "mentions": [],
       "first_seen": "2026-12-30",
-      "copy": "archive/court/2027-01-06_agenda_8690_0041a6ca.pdf",
-      "text": "read from scan"
+      "copy": "archive/court/2027-01-06_agenda_8690_47376d46.pdf",
+      "earlier": [
+        {
+          "sha256": "0041a6ca67864c5529bac909959e2555c180eac560ff82b29436908fcbde222e",
+          "copy": "archive/court/2027-01-06_agenda_8690_0041a6ca.pdf",
+          "replaced": "2026-12-31"
+        }
+      ]
     },
     "8687": {
       "title": "Commissioners Court Public Hearing Agenda 01/06/2027",
       "kind": "Agenda",
       "meeting": "2027-01-06",
       "link": "https://grimescotx.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=8687,plainText=false)",
-      "sha256": "5f67276266ab4aaccb673bee80901c018fe73558609923df86aaa0e6e8894a42",
+      "sha256": "e0cef0b2c18d6a666072f1445fda955cabe087ef6c1a72d98f078622deff89cf",
       "mentions": [],
       "first_seen": "2026-12-30",
-      "copy": "archive/court/2027-01-06_agenda_8687_5f672762.pdf",
-      "text": "read from scan"
+      "copy": "archive/court/2027-01-06_agenda_8687_e0cef0b2.pdf",
+      "earlier": [
+        {
+          "sha256": "5f67276266ab4aaccb673bee80901c018fe73558609923df86aaa0e6e8894a42",
+          "copy": "archive/court/2027-01-06_agenda_8687_5f672762.pdf",
+          "replaced": "2026-12-31"
+        }
+      ]
     }
   }
 }

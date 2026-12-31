@@ -1,12 +1,12 @@
 {
   "_checked": {
-    "air": "2026-12-30",
-    "corps": "2026-12-30",
-    "county": "2026-12-30",
-    "rrc": "2026-12-30",
-    "tceq": "2026-12-30",
-    "tdlr": "2026-12-30",
-    "txdot": "2026-12-30"
+    "air": "2026-12-31",
+    "corps": "2026-12-31",
+    "county": "2026-12-31",
+    "rrc": "2026-12-31",
+    "tceq": "2026-12-31",
+    "tdlr": "2026-12-31",
+    "txdot": "2026-12-31"
   },
   "_recorded": [
     "air",
@@ -46,6 +46,12 @@
     "status": "on the agenda",
     "link": "https://grimescotx.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=8669,plainText=false)",
     "first_seen": "2026-11-25"
+  },
+  "county:86f7b9102dfc": {
+    "what": "Commissioners Court agenda item for 2027-01-06: Discuss and take action to schedule public hearings on 1) minor site permit application and fee, 2) conditional permit approval procedure, 3) Addendum 2027-1 to the Infrastructure Regulations, 4) 2027 revised Development Services Fee Schedule.",
+    "status": "on the agenda",
+    "link": "https://grimescotx.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=8690,plainText=false)",
+    "first_seen": "2026-12-31"
   },
   "rrc:00018:EXPLORER PIPELINE COMPANY": {
     "what": "Railroad Commission pipeline permit T-4 00018 in Grimes County, EXPLORER PIPELINE COMPANY (refined liquid product)",

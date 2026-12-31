@@ -420,5 +420,11 @@
     "layer": "gauges",
     "summary": "Stream gauges: Navasota River at Old San Antonio Road near Bryan is now much below normal for the time of year (was below normal)",
     "link": "https://waterdata.usgs.gov/monitoring-location/USGS-08110800/"
+  },
+  {
+    "date": "2026-12-31",
+    "layer": "permits",
+    "summary": "Permits: new, Commissioners Court agenda item for 2027-01-06: Discuss and take action to schedule public hearings on 1) minor site permit application and fee, 2) conditional permit approval procedure, 3) Addendum 2027-1 to the Infrastructure Regulations, 4) 2027 revised Development Services Fee Schedule.. Status: on the agenda",
+    "link": "https://grimescotx.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=8690,plainText=false)"
   }
 ]
